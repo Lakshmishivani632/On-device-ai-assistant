@@ -1,0 +1,97 @@
+﻿type,question,answer,pages,seconds,correct,made_up
+easy,What is the total number of credits in the programme?,The total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is kept as 163.,"[66, 15, 66]",9.8,,
+easy,What subjects are in the first semester?,The first semester subjects are HS102 English and HS104 Design Thinking.,"[70, 16, 72]",5.1,,
+easy,What subjects are in the second semester?,"The second semester courses are listed as follows:
+
+1. HS102 English
+2. HS104 Design Thinking","[16, 70, 72]",5.5,,
+easy,How many credits are given for Humanities and Social Sciences courses?,15 credits are given for Humanities and Social Science courses.,"[16, 15, 17]",4.3,,
+easy,What are the objectives of the induction program?,"The objectives of the induction program are:
+
+1. To prepare newly admitted undergraduate students for the new stage in their life by facilitating a smooth transition from their home and school environment into the college and university environment.
+2. To facilitate a healthy lifestyle.
+3. To promote creativity.
+4. To enhance bonding.
+5. To provide exposure to real-time industrial environments.
+6. To equip students with practical knowledge.
+7. To encourage an entrepreneurial mindset.
+8. To introduce students to design thinking and universal human values.","[20, 7, 147]",8.6,,
+easy,How many hours of lecture make one credit?,1 Hour,"[15, 68, 151]",4.5,,
+easy,What is the course code for Data Structures?,The course code for Data Structures is ES203.,"[79, 80, 70]",5.3,,
+easy,What topics are covered in Machine Learning?,"Topics covered in Machine Learning include:
+
+- Introduction to Theory of Learning
+- Convex functions and sets
+- Convex Optimization
+- Optimization Formulations of Data Analysis Problems
+- Regularization
+- Lasso
+- Gradient and Sub-gradient descent for non-smooth functions
+- SVM
+- Online Gradient Descent
+- Stochastic Gradient Descent
+- Duality and its examples
+- Accelerating Gradient Descent
+- Randomized Linear Algebra
+- Maximum likelihood estimation (MLE) in Binomial, Multinomial, Gaussian, models in exponential family
+- Expectation Maximization (EM) based learning in Mixture models
+- Hidden Markov Model
+- Dirichlet processes (Clustering)
+- Bayesian Machine Learning
+- Estimating decisions using posterior distributions
+- Model Evaluation and Model Selection
+- Ensemble Methods (Boosting, Bagging, Random Forests)
+- Sparse Modeling and Estimation
+- Introduction to Deep Learning and Feature Representation Learning
+- How GPUs are used in Deep Learning Networks
+- Text Books: Kevin Murphy, Machine Learning: A Probabilistic Perspective, MIT Press, 2012; Jeeva Jose, Introduction to Machine Learning, Khanna Book Publishing Company, 2020
+- References: Trevor Hastie, Robert Tibshirani, Jerome Friedman, The Elements of Statistical Learning, Springer 2009; Christopher Bishop, Pattern Recognition and Machine Learning, Springer, 2007","[137, 96, 141]",17.6,,
+easy,What is the duration of the induction program?,The duration of the induction program is three weeks.,"[20, 147, 154]",4.1,,
+easy,How many credits are given for Basic Science courses?,"For Basic Science courses, 23 credits are given.","[16, 15, 17]",0.7,,
+hard,Which semester has the Artificial Intelligence course and how many credits does it have?,Not found in the document.,"[147, 149, 147]",4.2,,
+hard,What are the course outcomes of Data Structures?,"The course outcomes for Data Structures are:
+
+- The students will be able to assess how the choice of data structures and algorithm design methods impacts the performance of programs.
+- The students will be able to choose the appropriate data structure and algorithm design method for a specified application.
+- The students will be able to write programs using object-oriented design principles.
+- The students will be able to solve problems using data structures such as linear lists, stacks, queues, hash tables, binary trees, heaps, tournament trees, binary search trees, and graphs.
+- The students will be able to write programs for these solutions.","[79, 80, 79]",5.1,,
+hard,Which lab courses are related to Machine Learning?,The lab courses related to Machine Learning are PC301 Programming with large datasets lab and PC210 Architectures for Management of Large Datasets.,"[127, 18, 103]",6.7,,
+hard,What is the difference between Professional Core and Professional Elective credits?,"The difference between Professional Core and Professional Elective credits is that Professional Core credits are 54, while Professional Elective credits are 18.","[18, 121, 15]",5.5,,
+hard,Which textbooks are suggested for Database Management Systems?,Not found in the document.,"[134, 34, 38]",5.4,,
+hard,What is needed to get an Honours degree?,Not found in the document.,"[37, 72, 70]",5.1,,
+hard,Which mathematics courses are included and in which semesters?,Not found in the document.,"[16, 19, 147]",3.3,,
+hard,What topics are in the first unit of Operating Systems?,"The first unit of Operating Systems covers the following topics:
+
+1. Introduction
+2. System Calls
+3. Processes and Threads Concepts
+4. CPU Scheduling
+5. Process Synchronization
+6. Classical Problems (Producer-Consumer, Dining Philosophers)
+7. Deadlocks: Detection, Prevention, and Avoidance Mechanisms
+8. Memory Management
+9. Segmentation and Paging
+10. Demand Paging
+11. Files and Directories organization
+12. Security and Protection Mechanisms
+13. System Threats, Case studies: UNIX and NT.","[114, 115, 115]",9.5,,
+hard,What are the internship requirements and their credits?,"The internship requirements for the course are 3 to 4 weeks, and the credits for the internship are 3.","[5, 122, 7]",5.6,,
+hard,Which professional electives are related to Natural Language Processing?,"The professional electives related to Natural Language Processing are listed in Appendix I as follows:
+
+1. Natural Language Processing
+2. Applications of Artificial Intelligence in Healthcare
+3. Information retrieval
+4. Mining of Massive Datasets (or, Techniques of Data Mining)
+5. Mathematics for Machine Learning
+6. Web Technologies for Advanced Data Visualization
+7. Introduction to toolkits for Machine Learning
+8. Advanced Machine Learning
+9. Neural Networks Architectures for Data Analysis
+
+These electives are recommended for students who want to focus on Natural Language Processing.","[127, 121, 106]",8.4,,
+none,What is the hostel fee?,Not found in the document.,"[70, 72, 150]",3.1,,
+none,Who is the Vice Chancellor of Andhra University?,Not found in the document.,"[7, 149, 149]",4.0,,
+none,What is the average placement salary of students?,Not found in the document.,"[70, 37, 72]",3.0,,
+none,What is the last date to apply for admission?,Not found in the document.,"[72, 70, 77]",4.8,,
+none,Which laptop should students buy?,Not found in the document.,"[149, 91, 79]",3.8,,
