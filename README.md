@@ -27,3 +27,8 @@ Answers questions about the AICTE model curriculum (B.Tech AI and Data Science, 
 | Average response time | 5.7 s | 2.9 s |
 
 Model memory: 1.17 GB (measured on the first run). The app uses chunk 100 because it made up fewer answers.
+
+## Demo video
+https://drive.google.com/file/d/13VapmqjxK9KhDRF8HCUhdbvzqnq6YblN/view?usp=sharing
+
+If the browser page does not load, run `python chat.py` in this folder.
