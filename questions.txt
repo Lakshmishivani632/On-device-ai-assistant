@@ -1,0 +1,25 @@
+easy|What is the total number of credits in the programme?
+easy|What subjects are in the first semester?
+easy|What subjects are in the second semester?
+easy|How many credits are given for Humanities and Social Sciences courses?
+easy|What are the objectives of the induction program?
+easy|How many hours of lecture make one credit?
+easy|What is the course code for Data Structures?
+easy|What topics are covered in Machine Learning?
+easy|What is the duration of the induction program?
+easy|How many credits are given for Basic Science courses?
+hard|Which semester has the Artificial Intelligence course and how many credits does it have?
+hard|What are the course outcomes of Data Structures?
+hard|Which lab courses are related to Machine Learning?
+hard|What is the difference between Professional Core and Professional Elective credits?
+hard|Which textbooks are suggested for Database Management Systems?
+hard|What is needed to get an Honours degree?
+hard|Which mathematics courses are included and in which semesters?
+hard|What topics are in the first unit of Operating Systems?
+hard|What are the internship requirements and their credits?
+hard|Which professional electives are related to Natural Language Processing?
+none|What is the hostel fee?
+none|Who is the Vice Chancellor of Andhra University?
+none|What is the average placement salary of students?
+none|What is the last date to apply for admission?
+none|Which laptop should students buy?
