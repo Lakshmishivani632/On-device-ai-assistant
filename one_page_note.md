@@ -4,7 +4,7 @@
 Ollama, qwen2.5:1.5b, Python, Streamlit, pypdf, rank_bm25, Excel. I used an AI assistant (Claude) for code, draft test questions, draft scoring, university research and this text.
 
 ## Time spent
-____ hours
+__6__ hours
 
 ## Three worst failures (chunk 100)
 1. AI course: said first semester and 163 credits. Correct: Semester IV, 3 credits.
