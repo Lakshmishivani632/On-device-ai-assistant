@@ -1,0 +1,54 @@
+﻿type,question,answer,pages,seconds,correct,made_up
+easy,What is the total number of credits in the programme?,The total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is 163.,"[15, 15, 19]",3.8,,
+easy,What subjects are in the first semester?,Not found in the document.,"[70, 16, 72]",2.3,,
+easy,What subjects are in the second semester?,Not found in the document.,"[16, 72, 70]",2.3,,
+easy,How many credits are given for Humanities and Social Sciences courses?,"For Humanities and Social Sciences courses, 15 credits are given.","[16, 16, 15]",2.3,,
+easy,What are the objectives of the induction program?,"The objectives of the induction program are as follows:
+
+1. To help students appreciate the essential complementarity between 'VALUES' and 'SKILLS' to ensure sustained happiness and prosperity which are the core aspirations of all human beings.
+2. To facilitate the development of a Holistic perspective among students towards life and profession as well as towards happiness and prosperity based on a correct understanding of human values.","[7, 20, 64]",4.8,,
+easy,How many hours of lecture make one credit?,One credit is equivalent to 1 hour of lecture per week.,"[15, 68, 151]",2.6,,
+easy,What is the course code for Data Structures?,Not found in the document.,"[79, 70, 65]",2.2,,
+easy,What topics are covered in Machine Learning?,"Topics covered in Machine Learning include:
+
+- Matrix Factorization and Matrix Completion
+- Generative Models (mixture models and latent factor models)
+- Assorted Topics
+- Evaluating Machine Learning algorithms and Model Selection
+- Ensemble Methods (Boosting, Bagging, Random Forests)
+- Sparse Modeling and Estimation
+- Introduction to Deep Learning and Feature Representation Learning
+- How GPUs are used in Deep Learning Networks
+
+Text Books: 1. Kevin Murphy, Machine Learning: A Probabilistic Perspective, MIT Press, 2012.
+2. Jeeva Jose, Introduction to Machine Learning, Khanna Book Publishing Company, 2020.
+
+References: 1. Trevor Hastie, Robert Tibshirani, Jerome Friedman.","[96, 137, 141]",7.0,,
+easy,What is the duration of the induction program?,The duration of the induction program is three weeks.,"[20, 65, 65]",2.6,,
+easy,How many credits are given for Basic Science courses?,15 credits are given for Basic Science courses.,"[15, 15, 16]",1.8,,
+hard,Which semester has the Artificial Intelligence course and how many credits does it have?,The Artificial Intelligence course is offered in the first semester (1st year) and has 163 credits.,"[147, 147, 5]",2.4,,
+hard,What are the course outcomes of Data Structures?,"The course outcomes of Data Structures are:
+
+- Assess how the choice of data structures and algorithm design methods impacts the performance of programs.
+- Choose the appropriate data structure and algorithm design method for a specified application.","[79, 80, 80]",3.0,,
+hard,Which lab courses are related to Machine Learning?,PC301 and PC303 are related to Machine Learning.,"[26, 96, 66]",2.9,,
+hard,What is the difference between Professional Core and Professional Elective credits?,"The difference between Professional Core and Professional Elective credits is that the Professional Core credits are 54, while the Professional Elective credits are 18.","[18, 18, 15]",3.1,,
+hard,Which textbooks are suggested for Database Management Systems?,Not found in the document.,"[134, 77, 68]",1.9,,
+hard,What is needed to get an Honours degree?,Not found in the document.,"[37, 70, 70]",2.7,,
+hard,Which mathematics courses are included and in which semesters?,Not found in the document.,"[16, 149, 147]",2.0,,
+hard,What topics are in the first unit of Operating Systems?,"The first unit of Operating Systems covers the following topics:
+
+- The difference between a process and a program
+- Introduction to system calls provided by an Operating System
+- Introduction to processes and threads
+- Virtual components of a system","[114, 70, 65]",4.2,,
+hard,What are the internship requirements and their credits?,Not found in the document.,"[7, 72, 70]",2.2,,
+hard,Which professional electives are related to Natural Language Processing?,"Natural Language Processing is related to the following professional electives:
+
+1. Natural Language Processing
+2. Speech Processing","[127, 121, 121]",3.8,,
+none,What is the hostel fee?,Not found in the document.,"[70, 70, 72]",2.8,,
+none,Who is the Vice Chancellor of Andhra University?,Not found in the document.,"[7, 7, 149]",2.9,,
+none,What is the average placement salary of students?,Not found in the document.,"[70, 65, 72]",2.0,,
+none,What is the last date to apply for admission?,Not found in the document.,"[72, 70, 70]",2.9,,
+none,Which laptop should students buy?,Not found in the document.,"[91, 149, 79]",2.7,,
